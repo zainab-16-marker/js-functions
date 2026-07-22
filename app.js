@@ -22,13 +22,39 @@ function add(numA, numB) {
 add(1, 6);
 
 
-function planetHasWater(plant){
-    if(plant=='erth'||plant=='mars'){
-        console.log(true);
-    }
-    else{
-      console.log(false) ;
-    }
-return plant;
+// function planetHasWater(plant){
+//     if(plant=='erth'||plant=='mars'){
+//         console.log(true);
+//     }
+//     else{
+//       console.log(false) ;
+//     }
+// return plant;
+// }
+// plant('erth');
+
+let num=19
+if(true){
+    console.log(num);
+    if(true){
+    const num=22
 }
-plant('erth');
+console.log(num);
+}
+
+
+
+let a = 4;
+
+const foo = (x) => {
+  let b = a * 4;
+
+  const bar = (y) => {
+    let c = y * b;
+    return c;
+  }
+
+  return bar(b);
+}
+
+console.log(foo(a));

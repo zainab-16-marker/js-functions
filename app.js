@@ -58,3 +58,36 @@ const foo = (x) => {
 }
 
 console.log(foo(a));
+
+
+const movies=['barbie','interstellar','getOut']
+console.log(movies);
+console.log(movies[0]); 
+movies.push('Parasite', 'Dune');
+
+console.log("================================");
+
+for (let idx = 0; idx < movies.length; idx++) {
+  console.log(movies[idx]);
+}
+
+// for (let movie of movies) {
+//   console.log(movie);
+// }
+
+console.log("================================");
+movies.forEach((movie, index) => {
+  if(index === 2) console.log("This is the third movie:");
+  console.log(movie);
+});
+
+console.log("================================");
+
+movies.forEach((movie) => {
+  console.log(movie)
+});
+console.log("================sescond exercise ================");
+const book=['The Shining','Pride and Prejudice'];
+console.log(book[1]);
+book[1]='Dune';
+console.log(book[1]);

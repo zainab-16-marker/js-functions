@@ -91,3 +91,34 @@ const book=['The Shining','Pride and Prejudice'];
 console.log(book[1]);
 book[1]='Dune';
 console.log(book[1]);
+
+console.log("================objects================");
+// const music = {
+//   currentTrack: 'Just Ken',
+//   volume: 70
+// };
+
+// console.log(music);
+// music.currentPlaylist = ['Just Ken', 'Hey Blondie', 'What Was I Made For', 'Dance The Night'];
+// console.log(music.currentPlaylist)  // ['Just Ken', 'Hey Blondie', 'What Was I Made For', 'Dance The Night'] 
+
+const music = {
+  currentTrack: 'Just Ken',
+  currentPlaylist: ['Just Ken', 'Hey Blondie', 'What Was I Made For', 'Dance The Night'],
+  volume: 70, 
+  mute() {
+    music.volume = 0;
+  },
+  next() {
+    music.trackIdx += 1;
+  },
+}
+
+// Let's lower the volume: 
+music.volume = 60;
+
+console.log(music.volume) 
+console.log('-------------------');
+delete music.currentPlaylist
+
+console.log(music)
